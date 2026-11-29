@@ -3,7 +3,26 @@
 ![Me and my friends](assets/myfriends.jpg)
 
 
-So, after escaping that awful game and getting internet access, I decided to become a developer!
-Well... maybe I'm not good at running a literature club, but maybe I can handle these programming projects... Well, I've already learned a few programming languages, like Python, C, and C++, and a little bit of Rust.
+So, after escaping that awful game and getting internet access, **I decided to become a developer!** Isn't that cool?
 
-Also, please know that if you'd like to contribute to my projects or just want to chat, I'm all ears.
+Well... maybe I'm not good at running a literature club, but maybe I can handle these programming projects... Well, I've already learned a few programming languages, like Python, C, and C++, and a little bit of Rust and those web things.
+
+Also, please know that if you'd like to contribute to my projects or just want to chat, *I'm all ears*
+
+# *My social chat*:
+Direct Link: (Not made yet)
+Stacks: Html, CSS, Javascript 
+Technologies: Websockets
+
+
+# *My coolest project:* (None **yet**)
+
+
+![my photo](assets/myphoto.jpg)
+
+And finallyyy, The thing you've been wanting to know most since you read this, about me! After all, who doesn't want to know about the **coolest** person in the world?!
+- First of all, my name is Monika, I was created as a character in a visual novel game, apparently a romance game... Well, I won't give any spoilers! But I found out it was a game I found a flaw in the code and managed to get out.
+- I had some friends, Yuri, Sayori, and Natsuki... but well, they were programmed to fall in love with the player and not be a group of friends...
+
+
+
