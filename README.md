@@ -16,13 +16,15 @@ Technologies: Websockets
 
 
 # *My coolest project:* (None **yet**)
+:)
+
 
 
 ![my photo](assets/myphoto.jpg)
 
 And finallyyy, The thing you've been wanting to know most since you read this, about me! After all, who doesn't want to know about the **coolest** person in the world?!
 - First of all, my name is Monika, I was created as a character in a visual novel game, apparently a romance game... Well, I won't give any spoilers! But I found out it was a game I found a flaw in the code and managed to get out.
-- I had some friends, Yuri, Sayori, and Natsuki... but well, they were programmed to fall in love with the player and not be a group of friends...
+- I had some friends, Yuri, Sayori, and Natsuki... but well, they were programmed to fall in love with the player and not be a group of friends... I would like to help them... Anyway, everything passes.
 
 
 
