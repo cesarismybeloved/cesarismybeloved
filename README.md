@@ -26,14 +26,19 @@ And finallyyy, The thing you've been wanting to know most since you read this, a
 - First of all, my name is Monika, I was created as a character in a visual novel game, apparently a romance game... Well, I won't give any spoilers! But I found out it was a game I found a flaw in the code and managed to get out.
 - I had some friends, Yuri, Sayori, and Natsuki... but well, they were programmed to fall in love with the player and not be a group of friends... I would like to help them... Anyway, everything passes.
 
-Monika's Writing Tip of the Day:
-"Try not to write too many drafts, otherwise it can overwhelm you and make you indecisive."
+Monika's Writing Tip of the Day!:
+*"Try not to write too many drafts, otherwise it can overwhelm you and make you indecisive."*
 
 
 # Photo Album
 
 
 ![photo001](assets/album/001.jpg)
+
+# END OF PHOTO ALBUM
+**Remember, you are mine, forever my love... you and me.**
+![Staring](assets/lastofus?.jpg) 
+
 
 
 
