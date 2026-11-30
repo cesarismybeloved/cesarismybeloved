@@ -10,9 +10,13 @@ Well... maybe I'm not good at running a literature club, but maybe I can handle 
 Also, please know that if you'd like to contribute to my projects or just want to chat, *I'm all ears*
 
 # *My social chat*:
-Direct Link: (Not made yet)
-Stacks: Html, CSS, Javascript 
+Direct Link: http://87.106.100.187:7277
+-
+Stacks: Html, CSS, Javascript |
 Technologies: Websockets
+
+**About HTTP**: I used http because firstly I'm poor (I accept sponsorships if you want, haha), be careful when uploading anything to the server, okay? I want you to be well, dear.
+I kindly ask that you do not attack the server in any way :)
 
 
 # *My coolest project:* (None **yet**)
