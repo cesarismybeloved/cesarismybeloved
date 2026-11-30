@@ -37,7 +37,7 @@ Monika's Writing Tip of the Day!:
 
 # END OF PHOTO ALBUM
 **Remember, you are mine, forever my love... you and me.**
-![Staring](assets/lastofus?.jpg) 
+![Staring](assets/lastofus.jpg) 
 
 
 
