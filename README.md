@@ -10,9 +10,9 @@ Well... maybe I'm not good at running a literature club, but maybe I can handle 
 Also, please know that if you'd like to contribute to my projects or just want to chat, *I'm all ears*
 
 # *My coolest project:* 
-- Link: **https://github.com/cesarismybeloved/cp
+- Link: **https://github.com/cesarismybeloved/cp**
 
-
+---
 
 ![my photo](assets/myphoto.jpg)
 
