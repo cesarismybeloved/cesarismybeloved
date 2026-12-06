@@ -10,7 +10,7 @@ Well... maybe I'm not good at running a literature club, but maybe I can handle 
 Also, please know that if you'd like to contribute to my projects or just want to chat, *I'm all ears*
 
 # *My social chat*:
-Direct Link: http://87.106.100.187:7277
+Direct Link: http://195.58.134.231:6226
 -
 Stacks: Html, CSS, Javascript |
 Technologies: Websockets
